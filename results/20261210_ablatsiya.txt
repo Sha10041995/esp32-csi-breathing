@@ -1,0 +1,28 @@
+﻿
+== ishlab chiqish (12-07, 12-09; 9 yozuv) ==
+variant              7.5  15.0  10.0  12.0   8.0  18.0  10.0  15.0   6.0   MAE   RMSE  +-1
+v1: 30 s, MCSsiz     7.5  15.2   9.5  12.0  10.2  10.0  10.0   8.5   8.0   2.17  3.58  5/9
+30 s + MCS           7.5  15.2   9.5  12.0  11.8  18.0  10.0   8.5   7.0   1.33  2.53  7/9
+60 s, MCSsiz         7.5   8.0  10.0  12.0   8.0  18.2  10.0   8.8   8.0   1.72  3.20  6/9
+v2: 60 s + MCS       7.5   8.0  10.0  12.0   8.0  18.2  10.0   8.8   6.8   1.58  3.14  7/9
+(doimiy 10/daq)                                                            3.17
+(doimiy 13/daq)                                                            3.72
+
+== mustaqil (12-10; 7 yozuv) ==
+variant             16.0   7.0   9.0  13.0  11.0  14.0  20.0   MAE   RMSE  +-1
+v1: 30 s, MCSsiz     8.5   7.0   7.2   7.2  11.0  10.2  11.8   3.86  4.99  2/7
+30 s + MCS          19.5   7.2   9.0  13.0  11.0   9.8  11.8   2.32  3.75  4/7
+60 s, MCSsiz         8.5   7.0   7.2  13.0  11.0  13.8  11.5   2.57  4.34  4/7
+v2: 60 s + MCS       8.8   7.0   9.0  13.0  11.0   9.8  11.5   2.86  4.52  4/7
+(doimiy 10/daq)                                                4.00
+(doimiy 13/daq)                                                3.29
+
+== MCS taqsimoti, 12-10 (HT paketlar) ==
+101241_nafas_16_tekshiruv.csv    MCS4:1% MCS5:58% MCS6:38% MCS7:3%
+101640_nafas_7_tekshiruv.csv     MCS5:18% MCS6:44% MCS7:36%
+101928_nafas_9_tekshiruv.csv     MCS5:10% MCS6:42% MCS7:48%
+102206_nafas_13_tekshiruv.csv    MCS5:8% MCS6:20% MCS7:72%
+102455_nafas_11_tekshiruv.csv    MCS7:100%
+102737_nafas_14_tekshiruv.csv    MCS4:2% MCS5:8% MCS6:48% MCS7:42%
+103020_nafas_20_tekshiruv.csv    MCS6:16% MCS7:84%
+100611_bosh_xona_1.csv           MCS6:31% MCS7:69%

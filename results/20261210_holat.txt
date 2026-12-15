@@ -1,0 +1,24 @@
+﻿yozuv                                  haq. holat2,% otish   ampl  dRSSI MCS asos/h2 tuzatishsiz   MCS holat
+20261207_142649_nafas_15_yolgiz         7.5        0     0    nan    nan       7.0/-         7.5   7.5   7.5
+20261207_143739_nafas_15_metronom2s    15.0        0     0    nan    nan       7.0/-        15.2  15.2  15.2
+20261207_145523_nafas_10_metronom3s    10.0        0     0    nan    nan       7.0/-         9.5   9.5   9.5
+20261209_101027_nafas_12_pcap          12.0       14     5   0.33   -6.1     4.8/3.2        12.0  12.0  12.0
+20261209_101339_nafas_8_pcap            8.0       25     7   1.68    2.5     4.2/4.1        11.0  11.8   8.2
+20261209_101611_nafas_18_pcap          18.0       22     7   1.57    2.7     4.7/3.5        10.0  18.0  18.0
+20261209_101842_nafas_10_pcap          10.0       17     4   0.23   -8.9     4.4/2.9        10.0  10.0  10.0
+20261209_102110_nafas_15_pcap          15.0       27     6   0.57   -3.7     4.5/4.4         8.5   8.5  15.2
+20261209_102402_nafas_6_pcap            6.0       50     6   2.62    3.3     4.5/4.7         8.0   7.0   9.2
+20261210_101241_nafas_16_tekshiruv     16.0       34     7   0.58   -4.8     5.7/5.0         8.5  19.5   9.2
+20261210_101640_nafas_7_tekshiruv       7.0       19     2   0.46   -6.3     6.5/5.0         7.0   7.2   7.0
+20261210_101928_nafas_9_tekshiruv       9.0       10     2   0.57   -5.1     6.5/5.0         7.2   9.0   9.0
+20261210_102206_nafas_13_tekshiruv     13.0       11     2   0.55   -4.8     6.7/5.8         7.2  13.0  13.0
+20261210_102455_nafas_11_tekshiruv     11.0        0     0    nan    nan       7.0/-        11.0  11.0  11.0
+20261210_102737_nafas_14_tekshiruv     14.0        0     0    nan    nan       6.3/-         9.5   9.8   9.5
+20261210_103020_nafas_20_tekshiruv     20.0        0     0    nan    nan       6.8/-        11.8  11.8  11.8
+20261209_092047_bosh_xona_pcap          nan        8     1   0.47   -5.8     6.9/5.5         6.2  12.8   9.0
+20261210_100611_bosh_xona_1             nan       34     3   0.54   -5.4     6.9/6.1         9.0  21.2  17.0
+A 12-07: MAE tuzatishsiz 0.25 (3/3), MCS 0.25 (3/3), holat 0.25 (3/3)
+B 12-09: MAE tuzatishsiz 3.25 (2/6), MCS 1.88 (4/6), holat 0.62 (5/6)
+B 12-10: MAE tuzatishsiz 3.96 (2/7), MCS 2.32 (4/7), holat 2.79 (4/7)
+hammasi: MAE tuzatishsiz 3.00 (7/16), MCS 1.77 (11/16), holat 1.50 (12/16)
+holatli yozuvlar: 12  20lg(ampl) va dRSSI: [(np.float64(-9.7), np.float64(-6.1)), (np.float64(4.5), np.float64(2.5)), (np.float64(3.9), np.float64(2.7)), (np.float64(-12.7), np.float64(-8.9)), (np.float64(-4.9), np.float64(-3.7)), (np.float64(8.4), np.float64(3.3)), (np.float64(-4.7), np.float64(-4.8)), (np.float64(-6.7), np.float64(-6.3)), (np.float64(-4.9), np.float64(-5.1)), (np.float64(-5.1), np.float64(-4.8)), (np.float64(-6.5), np.float64(-5.8)), (np.float64(-5.3), np.float64(-5.4))]

@@ -1,0 +1,10 @@
+﻿fayl                                   haqiqiy     sc sc-xato   top5 aniqlik    pca pca-xato
+20261209_101027_nafas_12_pcap.csv         12.0   12.0    +0.0   12.0     7.1   14.0     +2.0
+20261209_101339_nafas_8_pcap.csv           8.0   10.2    +2.2   10.5     3.7   11.5     +3.5
+20261209_101611_nafas_18_pcap.csv         18.0   10.0    -8.0   10.0     3.9   10.0     -8.0
+20261209_101842_nafas_10_pcap.csv         10.0   10.0    +0.0   10.0     7.4    8.8     -1.2
+20261209_102110_nafas_15_pcap.csv         15.0    8.5    -6.5    8.5     3.7    8.5     -6.5
+20261209_102402_nafas_6_pcap.csv           6.0    8.0    +2.0    8.0     4.4    8.0     +2.0
+sc (asosiy)       : MAE 3.12/daq, RMSE 4.38, maks |xato| 8.0, |xato|<=1/daq: 33%
+sc top-5 mediana  : MAE 3.17/daq, RMSE 4.41, maks |xato| 8.0, |xato|<=1/daq: 33%
+pca               : MAE 3.87/daq, RMSE 4.62, maks |xato| 8.0, |xato|<=1/daq: 0%
