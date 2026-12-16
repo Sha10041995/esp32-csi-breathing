@@ -1,0 +1,12 @@
+﻿Usul: v2 (2026-12-09: MCS tenglashtirish + 60 s oyna)
+fayl                                   haqiqiy     sc sc-xato   top5 aniqlik    pca pca-xato
+20261210_101241_nafas_16_tekshiruv.csv    16.0    8.8    -7.2    8.8     4.1   13.8     -2.2
+20261210_101640_nafas_7_tekshiruv.csv      7.0    7.0    +0.0    7.0     7.0   11.0     +4.0
+20261210_101928_nafas_9_tekshiruv.csv      9.0    9.0    -0.0    9.0    12.6    9.0     -0.0
+20261210_102206_nafas_13_tekshiruv.csv    13.0   13.0    +0.0   13.0     7.3   12.0     -1.0
+20261210_102455_nafas_11_tekshiruv.csv    11.0   11.0    -0.0   11.0     8.7   11.0     -0.0
+20261210_102737_nafas_14_tekshiruv.csv    14.0    9.8    -4.2   10.0     5.9   10.0     -4.0
+20261210_103020_nafas_20_tekshiruv.csv    20.0   11.5    -8.5   11.5     5.7   20.0     +0.0
+sc (asosiy)       : MAE 2.86/daq, RMSE 4.52, maks |xato| 8.5, |xato|<=1/daq: 57%
+sc top-5 mediana  : MAE 2.82/daq, RMSE 4.48, maks |xato| 8.5, |xato|<=1/daq: 57%
+pca               : MAE 1.61/daq, RMSE 2.33, maks |xato| 4.0, |xato|<=1/daq: 57%

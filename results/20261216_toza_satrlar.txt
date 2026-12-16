@@ -1,0 +1,21 @@
+﻿20261207_142649_nafas_15_yolgiz.csv: buzilgan satr 0
+20261207_143739_nafas_15_metronom2s.csv: buzilgan satr 0
+20261207_145523_nafas_10_metronom3s.csv: buzilgan satr 0
+20261209_092047_bosh_xona_pcap.csv: buzilgan satr 0
+20261209_092308_tinch_otirish_pcap.csv: buzilgan satr 0
+20261209_101027_nafas_12_pcap.csv: buzilgan satr 0
+20261209_101339_nafas_8_pcap.csv: buzilgan satr 0
+20261209_101611_nafas_18_pcap.csv: buzilgan satr 0
+20261209_101842_nafas_10_pcap.csv: buzilgan satr 0
+20261209_102110_nafas_15_pcap.csv: buzilgan satr 0
+20261209_102402_nafas_6_pcap.csv: buzilgan satr 1 (satr 2)
+20261210_100611_bosh_xona_1.csv: buzilgan satr 1 (satr 2)
+20261210_100723_bosh_xona_2.csv: buzilgan satr 0
+20261210_101055_tinch_tekshiruv.csv: buzilgan satr 0
+20261210_101241_nafas_16_tekshiruv.csv: buzilgan satr 0
+20261210_101640_nafas_7_tekshiruv.csv: buzilgan satr 1 (satr 7463)
+20261210_101928_nafas_9_tekshiruv.csv: buzilgan satr 0
+20261210_102206_nafas_13_tekshiruv.csv: buzilgan satr 0
+20261210_102455_nafas_11_tekshiruv.csv: buzilgan satr 0
+20261210_102737_nafas_14_tekshiruv.csv: buzilgan satr 0
+20261210_103020_nafas_20_tekshiruv.csv: buzilgan satr 1 (satr 2)

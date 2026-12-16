@@ -1,0 +1,17 @@
+﻿haqiqiy  PLV mediana nazorat med.  nazorat 95%  quvvat orni  xulosa
+    7.5         0.61         0.32         0.43    yuqori 0%  tiklarga bog'langan
+   15.0         0.32         0.29         0.48   yuqori 34%  aniq bog'lanish yo'q
+   10.0         0.79         0.28         0.48    yuqori 0%  tiklarga bog'langan
+   12.0         0.93         0.25         0.48    yuqori 0%  tiklarga bog'langan
+    8.0         0.54         0.26         0.59    yuqori 0%  aniq bog'lanish yo'q
+   18.0         0.70         0.32         0.52   yuqori 16%  tiklarga bog'langan
+   10.0         0.46         0.33         0.40    yuqori 0%  tiklarga bog'langan
+   15.0         0.64         0.35         0.54    yuqori 9%  tiklarga bog'langan
+    6.0         0.16         0.34         0.52    yuqori 0%  aniq bog'lanish yo'q
+   16.0         0.41         0.28         0.65   yuqori 19%  aniq bog'lanish yo'q
+    7.0         0.63         0.31         0.53    yuqori 0%  tiklarga bog'langan
+    9.0         0.80         0.29         0.41    yuqori 0%  tiklarga bog'langan
+   13.0         0.50         0.28         0.47    yuqori 3%  tiklarga bog'langan
+   11.0         0.61         0.29         0.43   yuqori 12%  tiklarga bog'langan
+   14.0         0.45         0.29         0.54    yuqori 6%  aniq bog'lanish yo'q
+   20.0         0.42         0.32         0.45   yuqori 81%  aniq bog'lanish yo'q
