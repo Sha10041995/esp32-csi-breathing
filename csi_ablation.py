@@ -9,7 +9,7 @@ import numpy as np
 
 from csi_analyze import analyze, parse
 
-D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data_toza')
 SETS = {
     "ishlab chiqish (12-07, 12-09; 9 yozuv)":
         sorted(glob.glob(os.path.join(D, '20261207_14*_nafas_*.csv')))

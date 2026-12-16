@@ -2,7 +2,7 @@
 
 Code and recordings for the article (in Uzbek, submitted to *Al-Farg'oniy avlodlari*, 2026)
 
-> Sh. N. Abdukarimov, "ESP32-S3 va oddiy Wi-Fi kirish nuqtasi asosida nafas tezligini kontaktsiz o'lchash: signal
+> Sh. N. Abdukarimov, Z. Alimova, M. Makhmudov, Sh. Kurbonov, O. Kimizbayeva, "ESP32-S3 va oddiy Wi-Fi kirish nuqtasi asosida nafas tezligini kontaktsiz o'lchash: signal
 > sathining sakrashi artefakti va uni kamaytirish" (Contactless respiration rate estimation with ESP32-S3 and a commodity
 > Wi-Fi access point: the signal-level switching artefact and its mitigation).
 
@@ -15,22 +15,27 @@ belgilangan tezlikni bildiradi: nafas mustaqil datchik bilan o'lchanmagan.
 Python 3 with NumPy, SciPy and Matplotlib (the article used Python 3.14, NumPy 2.5.4, SciPy 1.18.1, Matplotlib 3.11.2).
 
 1. Extract the three `data/recordings_*.zip` archives into `data/`.
-2. Run the scripts from this folder:
+2. Remove the corrupted lines (4 lines in the 21 recordings): `python csi_tozala.py data_toza data/*.csv`. The other scripts read
+   `data_toza/`; the raw files stay unchanged.
+3. Run the scripts from this folder:
 
 | Command | What it reproduces |
 | --- | --- |
-| `python csi_validate.py <files>` | Frozen method v2 (`--v1` for v1) on the given recordings. For Table 2 pass the seven `data/20261210_*_nafas_*_tekshiruv.csv` files |
+| `python csi_validate.py <files>` | Frozen method v2 (`--v1` for v1) on the given recordings. For Table 2 pass the seven `data_toza/20261210_*_nafas_*_tekshiruv.csv` files |
 | `python csi_holat_ablatsiya.py` | Table 3 |
 | `python csi_ablation.py` | Window / MCS ablation and the constant-rate comparison |
 | `python csi_holat.py` | Signal-level states, their size in CSI and RSSI |
 | `python csi_mcs_ulush.py` | Amplitude change between consecutive packets with and without an MCS change |
-| `python fig_sath_sakrash_taqriz.py`, `python fig_tekshiruv_taqriz.py` | Figures 1 and 2 |
+| `python csi_faza.py data_toza/*_nafas_*.csv` | Phase stability at the paced rate against control frequencies |
+| `python fig_sath_sakrash_taqriz.py`, `python fig_tekshiruv_yakuniy.py` | Figures 1 and 2 |
 
-The output of the original runs is in `results/`. Comments and messages in the code are in Uzbek.
+The numbers in the final article are in `results/20261216_toza_*.txt`. The earlier files in `results/` come from the runs made
+before the corrupted lines were removed; one such line had distorted the recording at 6 breaths/min (its time axis reached 2025 s),
+so the development-set numbers there differ slightly. The frozen method and the test-set results did not change. Comments and messages in the code are in Uzbek.
 
 ## Recordings
 
-One participant (the author), one room, metronome-paced breathing: inhale on one sound, exhale on the next, so the paced rate
+One participant (the first author), one room, metronome-paced breathing: inhale on one sound, exhale on the next, so the paced rate
 is 30/T breaths/min for a sound every T seconds. **Breathing was not measured with an independent sensor.**
 
 | Set | Date | Access point | Paced rates, breaths/min |

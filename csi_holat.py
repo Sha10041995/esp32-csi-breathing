@@ -14,7 +14,7 @@ from scipy.signal import butter, sosfiltfilt, welch
 from csi_analyze import hampel, parse
 
 sys.stdout.reconfigure(encoding='utf-8')
-D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data_toza')
 FS = 50.0
 FILES = {'20261207_142649_nafas_15_yolgiz': 7.5, '20261207_143739_nafas_15_metronom2s': 15, '20261207_145523_nafas_10_metronom3s': 10,
          '20261209_101027_nafas_12_pcap': 12, '20261209_101339_nafas_8_pcap': 8, '20261209_101611_nafas_18_pcap': 18,
